@@ -2,13 +2,14 @@ import { ImageOff } from "lucide-react";
 import type { SalonServiceCard } from "../lib/salon-config";
 
 type ServiceGridProps = {
+  /** Six to eight portfolio cards; repeated service categories are allowed. */
   services: readonly SalonServiceCard[];
   onRequestBooking: (serviceId: string) => void;
 };
 
 export function ServiceGrid({ services, onRequestBooking }: ServiceGridProps) {
-  if (services.length > 8) {
-    throw new Error(`ServiceGrid supports up to 8 highlighted service cards; received ${services.length}.`);
+  if (services.length < 6 || services.length > 8) {
+    throw new Error(`ServiceGrid requires 6–8 portfolio cards; received ${services.length}.`);
   }
 
   return (
@@ -16,13 +17,13 @@ export function ServiceGrid({ services, onRequestBooking }: ServiceGridProps) {
       <div className="mx-auto max-w-6xl px-5">
         <header className="mb-9 max-w-2xl">
           <p className="mb-3 text-xs uppercase tracking-[0.22em] text-primary">
-            Serviços
+            Serviços e trabalhos
           </p>
           <h2 className="font-display text-4xl leading-tight sm:text-5xl">
-            Encontre o cuidado ideal para você.
+            Um pouco do que fazemos.
           </h2>
           <p className="mt-3 text-muted-foreground">
-            Conheça alguns dos serviços do salão e solicite seu horário pelo WhatsApp.
+            Explore alguns trabalhos do salão e solicite seu horário pelo WhatsApp.
           </p>
         </header>
 
