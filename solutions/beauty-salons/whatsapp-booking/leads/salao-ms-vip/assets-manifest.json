@@ -1,0 +1,105 @@
+{
+  "lead": "MS VIP",
+  "instagram": "https://www.instagram.com/salao_ms.vip/",
+  "sourceProfile": "https://glamspot.com.br/salao/salao_ms.vip",
+  "authorization": {
+    "status": "not-requested",
+    "scope": null,
+    "confirmedAt": null
+  },
+  "selectionPolicy": {
+    "distinctServiceRequired": true,
+    "mustMatchCardTitle": true,
+    "qualityChecks": [
+      "sharp-focus",
+      "adequate-lighting",
+      "clean-framing",
+      "sufficient-resolution",
+      "no-screenshot-or-watermark"
+    ],
+    "rejectNearDuplicates": true,
+    "doNotFillSlotsWithoutEvidence": true
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "service": "Corte",
+      "sourceGroup": "Corte & Finalização",
+      "sourcePostUrl": "",
+      "localFile": "",
+      "altText": "",
+      "permissionStatus": "pending",
+      "qualityStatus": "not-reviewed"
+    },
+    {
+      "slot": 2,
+      "service": "Finalização",
+      "sourceGroup": "Corte & Finalização",
+      "sourcePostUrl": "",
+      "localFile": "",
+      "altText": "",
+      "permissionStatus": "pending",
+      "qualityStatus": "not-reviewed"
+    },
+    {
+      "slot": 3,
+      "service": "Manicure",
+      "sourceGroup": "Básico (Mani & Pedi)",
+      "sourcePostUrl": "",
+      "localFile": "",
+      "altText": "",
+      "permissionStatus": "pending",
+      "qualityStatus": "not-reviewed"
+    },
+    {
+      "slot": 4,
+      "service": "Pedicure",
+      "sourceGroup": "Básico (Mani & Pedi)",
+      "sourcePostUrl": "",
+      "localFile": "",
+      "altText": "",
+      "permissionStatus": "pending",
+      "qualityStatus": "not-reviewed"
+    },
+    {
+      "slot": 5,
+      "service": "Cílios",
+      "sourceGroup": "Cílios",
+      "sourcePostUrl": "",
+      "localFile": "",
+      "altText": "",
+      "permissionStatus": "pending",
+      "qualityStatus": "not-reviewed"
+    },
+    {
+      "slot": 6,
+      "service": "Depilação",
+      "sourceGroup": "Depilação",
+      "sourcePostUrl": "",
+      "localFile": "",
+      "altText": "",
+      "permissionStatus": "pending",
+      "qualityStatus": "not-reviewed"
+    },
+    {
+      "slot": 7,
+      "service": "A definir",
+      "sourceGroup": "Sem evidência",
+      "sourcePostUrl": "",
+      "localFile": "",
+      "altText": "",
+      "permissionStatus": "pending",
+      "qualityStatus": "not-reviewed"
+    },
+    {
+      "slot": 8,
+      "service": "A definir",
+      "sourceGroup": "Sem evidência",
+      "sourcePostUrl": "",
+      "localFile": "",
+      "altText": "",
+      "permissionStatus": "pending",
+      "qualityStatus": "not-reviewed"
+    }
+  ]
+}
