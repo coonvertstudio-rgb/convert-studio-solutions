@@ -7,8 +7,8 @@ type ServiceGridProps = {
 };
 
 export function ServiceGrid({ services, onRequestBooking }: ServiceGridProps) {
-  if (services.length !== 8) {
-    throw new Error(`ServiceGrid expects 8 service cards; received ${services.length}.`);
+  if (services.length > 8) {
+    throw new Error(`ServiceGrid supports up to 8 highlighted service cards; received ${services.length}.`);
   }
 
   return (
