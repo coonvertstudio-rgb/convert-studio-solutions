@@ -26,4 +26,4 @@ Não inclua dados de outro salão. Cada cliente deve ter seus próprios textos, 
 
 A grade aceita imagens locais versionadas no projeto. Para produção, prefira baixar e otimizar os arquivos aprovados e guardá-los em `public/images/services/` ou no diretório de assets adotado pela aplicação. Evite usar URLs temporárias do CDN do Instagram como origem de produção.
 
-Leia `../docs/instagram-assets-workflow.md` para o fluxo de seleção e autorização de imagens.
+Leia `../docs/instagram-assets-workflow.md` para o fluxo de seleção e autorização de imagens. O arquivo `assets-manifest.example.json` registra oito slots, origem e estado de autorização. Depois de copiar o manifesto para a raiz do projeto do cliente e preencher os dados, valide com `node scripts/validate-salon-assets.mjs caminho/do/manifest.json`. O validador exige oito arquivos locais existentes e autorização registrada.
