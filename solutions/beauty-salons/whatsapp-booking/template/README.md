@@ -1,29 +1,32 @@
 # Base técnica — salão com pré-agendamento pelo WhatsApp
 
-Esta pasta contém a primeira base técnica genérica da oferta. Ela não é uma cópia do projeto Fulviane's e ainda não constitui uma aplicação pronta para deploy.
+Esta pasta contém uma base técnica reutilizável para adaptar sites de salões. Ela não é uma cópia do projeto Fulviane's e ainda precisa ser integrada a uma aplicação hospedeira para publicação.
+
+## Regra da grade visual
+
+- A grade deve ter **no mínimo 6 e no máximo 8 cards**.
+- A oferta completa padrão usa 8 cards.
+- Uma prévia pode usar de 6 a 8 cards.
+- **Card não é sinônimo de serviço diferente.** Um mesmo serviço/categoria pode aparecer em vários cards quando cada um apresenta um trabalho, técnica ou resultado visual realmente distinto.
+- Exemplo: loiros, alisamento, corte, dois resultados de unhas e dois trabalhos de estética podem formar 7 cards.
+- Não repetir fotos, nem criar títulos diferentes para disfarçar o mesmo trabalho.
+- Não inventar serviços para completar a grade. Se não houver seis trabalhos legítimos e imagens autorizadas, registrar a pendência e não apresentar a grade como pronta.
 
 ## Conteúdo
 
-- `src/lib/salon-config.ts`: configuração independente por salão e oito cards de serviços.
+- `src/lib/salon-config.ts`: configuração por salão e validação de 6–8 cards.
 - `src/lib/booking.ts`: montagem da mensagem de pré-agendamento.
-- `src/components/ServiceGrid.tsx`: grade responsiva com até oito cards, imagens e estado de fallback. A oferta padrão completa usa oito; uma prévia pode usar menos quando o perfil não comprovar oito serviços/imagens adequados.
+- `src/components/ServiceGrid.tsx`: grade responsiva, repetição de categorias permitida e fallback para imagem pendente.
+- `assets-manifest.example.json`: modelo de rastreio de origem e autorização das imagens.
 
 ## Integração
 
-A base foi escrita em React + TypeScript e usa Tailwind CSS e lucide-react, compatíveis com a stack identificada no projeto de referência. Ao integrar, adapte os aliases de importação e tokens visuais ao projeto destino.
+Base em React + TypeScript, Tailwind CSS e lucide-react. Ao integrar, adapte aliases de importação e tokens visuais ao projeto hospedeiro. O fluxo WhatsApp é uma solicitação de horário; não confirma nem reserva disponibilidade automaticamente.
 
 ## Personalização por cliente
 
-Edite apenas o objeto de configuração e os oito cards:
-- nome, tagline e contatos;
-- número de WhatsApp em formato internacional, somente dígitos;
-- nome, categoria, descrição e CTA dos serviços;
-- caminho local de cada imagem e texto alternativo.
-
-Não inclua dados de outro salão. Cada cliente deve ter seus próprios textos, imagens autorizadas, contatos e serviços.
+Edite nome, tagline, telefone, títulos, categorias, descrições, CTAs, caminhos locais e textos alternativos. Use IDs únicos por card, mesmo quando dois cards representam a mesma categoria/serviço.
 
 ## Imagens
 
-A grade aceita imagens locais versionadas no projeto. Para produção, prefira baixar e otimizar os arquivos aprovados e guardá-los em `public/images/services/` ou no diretório de assets adotado pela aplicação. Evite usar URLs temporárias do CDN do Instagram como origem de produção.
-
-Leia `../docs/instagram-assets-workflow.md` para o fluxo de seleção e autorização de imagens. A seleção deve variar os procedimentos, corresponder cada foto ao serviço nomeado e reprovar imagens de baixa qualidade ou quase duplicadas. Nunca completar vagas com serviços ou imagens sem evidência. O arquivo `assets-manifest.example.json` registra oito slots, origem e estado de autorização. Depois de copiar o manifesto para a raiz do projeto do cliente e preencher os dados, valide com `node scripts/validate-salon-assets.mjs caminho/do/manifest.json`. O validador exige oito arquivos locais existentes e autorização registrada.
+Use arquivos locais aprovados em `public/images/services/` ou no diretório de assets adotado pela aplicação. Não use URLs temporárias do CDN do Instagram como origem permanente. Leia `../docs/instagram-assets-workflow.md` antes de selecionar imagens.
