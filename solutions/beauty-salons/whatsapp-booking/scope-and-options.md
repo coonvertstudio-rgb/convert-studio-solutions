@@ -4,13 +4,15 @@
 
 - Site responsivo e personalizado.
 - Apresentação do salão.
-- Catálogo de serviços e categorias.
-- Galeria ou portfólio com materiais autorizados.
+- Grade visual com oito cards de serviços, cada um com foto, nome, categoria, descrição curta e CTA.
+- Galeria ou portfólio complementar, quando previsto no escopo aprovado.
 - Informações de contato e localização.
 - Pré-agendamento com escolha de serviço e preferências acordadas.
 - Resumo e mensagem pré-preenchida para WhatsApp.
 - Confirmação manual pelo salão.
 - Publicação e validação básica.
+
+As oito imagens devem ser próprias do salão ou estar autorizadas para uso. A seleção prioriza os serviços mais representativos do negócio.
 
 ## Complementares — orçamento à parte
 
