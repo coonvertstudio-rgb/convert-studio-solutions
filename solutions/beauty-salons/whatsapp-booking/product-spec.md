@@ -1,136 +1,65 @@
 # Especificação do serviço — Site para Salões de Beleza com Pré-agendamento pelo WhatsApp
 
 - **Status:** primeira especificação comercial
-- **Versão:** 0.2
+- **Versão:** 0.3
 - **Área:** soluções produtizadas / beleza
-- **Modelo:** serviço de desenvolvimento personalizado sobre uma base técnica reutilizável
+- **Modelo:** serviço personalizado sobre base reutilizável
 
-## 1. Resumo da oferta
+## 1. Oferta
 
-Desenvolvimento de um site institucional personalizado para salões de beleza, com apresentação dos serviços e trabalhos do estabelecimento e um fluxo de pré-agendamento que organiza as preferências do visitante e prepara uma mensagem para envio ao WhatsApp do salão.
+Site institucional responsivo para apresentar o salão, seus trabalhos e facilitar solicitações de horário por WhatsApp. O salão verifica disponibilidade e confirma manualmente.
 
-O site facilita a descoberta dos serviços e a solicitação de horários. O estabelecimento continua responsável por verificar disponibilidade e confirmar o agendamento.
+## 2. Proposta de valor
 
-## 2. Público
+- Reunir informações importantes em endereço próprio.
+- Apresentar trabalhos reais com organização visual.
+- Facilitar contato e solicitação de horário.
+- Organizar a mensagem inicial sem prometer reserva automática.
 
-Salões de beleza e estabelecimentos do segmento que precisam apresentar seus serviços profissionalmente na web e oferecer um caminho simples para receber solicitações de horário.
-
-A adequação de cada lead deve ser validada individualmente. Não presumir que todo salão precise de um site ou que tenha o mesmo processo de atendimento.
-
-## 3. Proposta de valor
-
-- Reunir informações importantes do salão em um endereço próprio.
-- Apresentar serviços e trabalhos com organização visual.
-- Facilitar o contato e a solicitação de horário.
-- Reduzir a troca inicial de mensagens necessária para entender o pedido do cliente final.
-- Permitir que o salão confirme a disponibilidade diretamente.
-
-## 4. Escopo padrão proposto
-
-### 4.1 Site institucional
+## 3. Escopo padrão
 
 - Página responsiva para celular, tablet e desktop.
 - Identidade visual adaptada ao salão.
-- Apresentação do estabelecimento.
-- Informações de contato e localização fornecidas pelo cliente.
-- Chamadas para ação que direcionam ao contato ou ao pré-agendamento.
+- Apresentação, contato e localização fornecidos pelo cliente.
+- Chamadas para ação e pré-agendamento pelo WhatsApp.
+- Publicação e validação funcional básica.
 
-### 4.2 Catálogo visual de serviços — oito cards
+### Grade visual — oito cards na oferta completa
 
-- Exatamente oito cards destacados na grade padrão.
-- Cada card apresenta foto, nome do serviço, categoria e descrição curta.
-- CTA direciona para o pré-agendamento com o serviço selecionado.
-- Imagens devem representar serviços reais do salão e estar autorizadas para uso.
-- Conteúdo e ordem dos oito cards são configurados conforme os serviços mais relevantes daquele estabelecimento.
-- Serviços adicionais podem ser apresentados em texto ou em outra seção, conforme o escopo aprovado; a grade padrão mantém oito destaques.
-- Informação de preço somente conforme orientação do cliente; por padrão, não presumir nem publicar valores.
+- A oferta completa apresenta **8 cards**.
+- Prévia comercial: **mínimo de 6 e máximo de 8 cards**.
+- Um card representa um trabalho/resultado visual, não obrigatoriamente um serviço diferente.
+- Pode haver vários cards da mesma categoria ou serviço, desde que mostrem trabalhos distintos e que cada foto corresponda ao título.
+- Cada card contém foto autorizada, título do trabalho, categoria, descrição curta e CTA.
+- Não repetir imagens, inventar serviços nem usar fotos genéricas como portfólio do salão.
+- Se não houver seis trabalhos distintos e comprováveis, registrar a limitação em vez de preencher artificialmente.
 
-### 4.3 Trabalhos e portfólio
+### Pré-agendamento
 
-- Galeria complementar de trabalhos, resultados ou ambiente quando fizer sentido para o projeto.
-- Conteúdo e imagens fornecidos ou autorizados pelo salão.
-- Nenhuma imagem de cliente ou profissional será reutilizada de outro projeto sem autorização específica.
+1. Visitante escolhe um card/trabalho.
+2. Informa preferências opcionais acordadas (profissional, data, período e observação).
+3. Revisa o resumo.
+4. Abre WhatsApp com mensagem pré-preenchida.
+5. Salão verifica disponibilidade e confirma manualmente.
 
-### 4.4 Pré-agendamento pelo WhatsApp
+## 4. Complementos — orçamento à parte
 
-Fluxo padrão proposto:
-1. Visitante seleciona um dos serviços destacados.
-2. Informa preferências de profissional, quando aplicável.
-3. Pode indicar data e período preferidos.
-4. Pode incluir observação não sensível e opcional.
-5. Revisa o resumo da solicitação.
-6. Aciona o WhatsApp com uma mensagem pré-preenchida.
-7. Salão verifica a disponibilidade e confirma manualmente.
+Agenda sincronizada, disponibilidade em tempo real, painel administrativo, confirmações e lembretes automáticos, pagamentos, gestão de clientes, integrações, múltiplas unidades, relatórios avançados, Pixel/eventos e documentos de privacidade personalizados dependem de levantamento, viabilidade e orçamento adicional.
 
-Campos devem ser configurados conforme o processo real do estabelecimento. Informações opcionais devem permanecer opcionais sempre que possível.
+## 5. Premissas e limites
 
-### 4.5 Publicação
+- Mensagem enviada não significa horário reservado.
+- Não há sincronização automática, painel administrativo ou automações no escopo padrão.
+- Cliente valida dados, serviços, contatos, endereço, horários e direitos de uso dos ativos.
+- Imagens devem ser próprias ou autorizadas para o escopo específico.
+- Custos de terceiros são explicitados na proposta.
 
-- Preparação e publicação do site.
-- Configuração técnica do domínio conforme acesso e titularidade acordados.
-- Verificação funcional em dispositivos e navegadores comuns.
-- Entrega dos links e orientações básicas de uso.
+## 6. Personalização
 
-## 5. Funcionalidades complementares — orçamento à parte
+Cores, tipografia, identidade, textos, seleção de 6–8 cards na prévia (8 na oferta completa), imagens autorizadas, contatos e campos do pré-agendamento dentro do fluxo padrão.
 
-Os itens abaixo não integram o escopo padrão. Podem ser avaliados e implementados mediante orçamento adicional, prazo e requisitos específicos:
+Mudanças estruturais e integrações são estimadas separadamente.
 
-- Agenda sincronizada ou disponibilidade em tempo real.
-- Painel administrativo para equipe ou gestão.
-- Confirmações, lembretes e automações.
-- Pagamentos online, sinal ou checkout.
-- Integrações com sistemas externos.
-- Gestão de clientes, histórico e cadastro.
-- Múltiplas unidades, profissionais e regras complexas de agenda.
-- Relatórios e analytics avançados.
-- Pixel de publicidade e eventos de conversão.
-- Política de privacidade ou documentos personalizados que exijam levantamento específico.
-- Funcionalidades adicionais solicitadas pelo estabelecimento.
+## 7. Validação contínua
 
-A viabilidade depende de APIs, fornecedores, contas, permissões, custos recorrentes, requisitos legais e infraestrutura. Não apresentar esses itens como disponíveis antes de definir e validar a implementação.
-
-## 6. Fora do padrão e premissas
-
-- O pré-agendamento não reserva horário automaticamente.
-- O envio de mensagem não significa agendamento confirmado.
-- Não há sincronização de agenda ou bloqueio automático de horários no fluxo padrão.
-- Não há painel administrativo próprio no padrão.
-- O salão fornece e valida seus serviços, horários, contatos, endereço, preços (quando publicados) e políticas operacionais.
-- O cliente confirma que possui direitos ou autorização para utilizar as imagens, marcas, depoimentos e avaliações fornecidos.
-- O salão é responsável por responder às solicitações e confirmar os horários.
-- Custos de domínio, serviços de terceiros, hospedagem especial e ferramentas pagas devem ser explicitados na proposta conforme o caso.
-
-## 7. Personalização controlada
-
-Personalizáveis no padrão:
-- Cores, tipografia e direção visual.
-- Nome, logotipo e identidade do salão.
-- Textos institucionais.
-- Os oito serviços destacados, categorias e descrições.
-- Imagens autorizadas.
-- Contatos, localização e horários.
-- Preferências de campos do pré-agendamento dentro do fluxo padrão.
-
-Mudanças estruturais, integrações e regras de negócio adicionais devem ser estimadas separadamente.
-
-## 8. Informações necessárias do cliente
-
-A lista inicial de onboarding está em `client-onboarding.md`. Solicitar informações em etapas e por meio assíncrono sempre que possível, evitando briefings excessivos.
-
-## 9. Critérios de aceite
-
-Consultar `acceptance-criteria.md`. A entrega deve respeitar o escopo aprovado e os dados validados pelo cliente.
-
-## 10. O que ainda precisa ser validado
-
-Esta especificação deriva de uma implementação real e deve ser validada em novas entregas:
-- Quais oito serviços são mais representativos por salão.
-- Como obter e aprovar as imagens com menor esforço.
-- Campos mais úteis para o pré-agendamento sem aumentar atrito.
-- Processo de coleta de conteúdo e aprovação.
-- Tempo real de produção e suporte.
-- Necessidade de diferentes variantes por porte ou tipo de salão.
-
-## 11. Referência de implementação
-
-Fulviane's é uma referência técnica de projeto entregue, não um template para copiar integralmente. O código está em repositório independente. A documentação técnica e os padrões reutilizáveis devem ser abstraídos sem dados, identidade ou ativos particulares da cliente.
+Medir tempo de preparação, adequação da grade, taxa de resposta, fricção no pré-agendamento e esforço de aprovação de conteúdo durante os testes comerciais.
