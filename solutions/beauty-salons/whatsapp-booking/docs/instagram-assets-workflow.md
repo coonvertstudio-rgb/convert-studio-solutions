@@ -17,32 +17,36 @@ Antes de usar fotos de trabalhos, clientes ou profissionais:
 
 Não usar fotos de outro salão nem imagens particulares da Fulviane's como substitutas.
 
-## Fluxo recomendado para leads interessados
+## Fluxo para leads interessados
 
 1. Registrar o perfil do Instagram e os links dos posts relevantes no cadastro do lead.
-2. Na conversa de autorização da prévia, explicar que podemos usar algumas imagens públicas do próprio salão apenas para preparar a demonstração privada.
-3. Obter confirmação expressa antes de copiar ou armazenar os arquivos.
-4. Selecionar até oito imagens que representem serviços diferentes, evitando repetições.
-5. Registrar para cada arquivo: URL original do post, data da autorização, descrição/serviço, nome do arquivo local e status.
-6. Baixar e otimizar as imagens por um processo controlado, fora do fluxo de anexos do ChatGPT.
-7. Armazenar cópias no diretório de assets do projeto da prévia, sem hotlink de URLs temporárias do CDN.
+2. Ao obter autorização para a prévia, confirmar se o salão permite usar algumas imagens publicadas no próprio perfil para montar uma demonstração privada.
+3. Registrar a autorização e o escopo: prévia privada, site final ou ambos.
+4. Selecionar oito imagens que representem serviços diferentes, evitando repetições.
+5. Registrar para cada arquivo: URL original do post, data da autorização, serviço representado, nome do arquivo local e status.
+6. Obter os arquivos por um canal autorizado: conexão oficial da conta profissional via Meta, pasta compartilhada pelo salão ou entrega de arquivos autorizada.
+7. Otimizar e armazenar os arquivos no diretório local do projeto da prévia, sem hotlink de URLs temporárias do CDN.
 8. Após a decisão comercial, confirmar a autorização para uso no site final e manter apenas os ativos aprovados.
 
-Se a autorização for apenas para uma prévia privada, não publicar as imagens em domínio público nem reutilizá-las em outro cliente.
+A autorização para uma prévia privada não equivale automaticamente à autorização para publicação em produção. Não publicar as imagens em domínio público nem reutilizá-las em outro cliente sem autorização apropriada.
 
-## O que pode ser automatizado agora
+## Como evitar anexos manuais ao ChatGPT
 
-- Grade padrão de oito cards.
-- Configuração de caminhos de imagem e textos alternativos.
-- Verificação de oito slots, títulos e alt text.
-- Organização dos arquivos locais por cliente.
-- Otimização e geração de variantes responsivas, quando a ferramenta de build for definida.
+O fluxo desejado é trabalhar com arquivos diretamente no workspace do projeto:
+- a origem e a autorização são registradas no manifesto de assets;
+- os arquivos autorizados são colocados na pasta local do projeto;
+- o código referencia os caminhos locais;
+- o processo de build valida se os oito arquivos estão presentes.
+
+Assim, não é necessário anexar oito imagens à conversa. O trabalho com arquivos pode ocorrer no ambiente local/Codex ou por uma pasta compartilhada autorizada.
 
 ## Limite da API oficial do Instagram
 
-A API oficial do Instagram é orientada a contas profissionais que autorizam o aplicativo e concedem permissões. Ela não deve ser tratada como um mecanismo de importação irrestrita de fotos de qualquer perfil de lead. A documentação da Meta descreve o acesso a contas e ativos pertencentes ao negócio ou a clientes que concederam acesso.
+A API oficial é orientada a contas profissionais e ativos aos quais o aplicativo recebeu autorização e permissões. Ela não deve ser tratada como um mecanismo de importação irrestrita de fotos de qualquer perfil de lead. A documentação da Meta descreve o acesso a contas próprias e a contas de clientes vinculadas ao Business Portfolio.
 
-Para uma integração oficial futura, o salão precisaria conectar/autorizAR sua conta profissional e conceder as permissões necessárias. Isso exige criar e configurar um aplicativo Meta, implementar OAuth, armazenar tokens com segurança e avaliar permissões/revisão aplicáveis.
+Para uma integração oficial futura, o salão precisaria conectar ou autorizar sua conta profissional e conceder as permissões necessárias. Isso exige criar e configurar um aplicativo Meta, implementar OAuth, armazenar tokens com segurança e avaliar permissões/revisão aplicáveis.
+
+Para o teste comercial inicial, uma pasta compartilhada pelo salão ou entrega autorizada de arquivos tende a ser mais simples do que desenvolver uma integração Meta completa.
 
 Referências:
 - Meta — Instagram Accounts / Business assets: https://developers.facebook.com/docs/business-management-apis/business-asset-management/guides/instagram-accounts
