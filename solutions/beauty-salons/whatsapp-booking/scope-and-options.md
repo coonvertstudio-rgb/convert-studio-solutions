@@ -4,15 +4,13 @@
 
 - Site responsivo e personalizado.
 - Apresentação do salão.
-- Grade visual com oito cards de serviços, cada um com foto, nome, categoria, descrição curta e CTA.
-- Galeria ou portfólio complementar, quando previsto no escopo aprovado.
-- Informações de contato e localização.
-- Pré-agendamento com escolha de serviço e preferências acordadas.
-- Resumo e mensagem pré-preenchida para WhatsApp.
-- Confirmação manual pelo salão.
-- Publicação e validação básica.
+- Grade completa com **8 cards**; prévias comerciais usam **6 a 8 cards**.
+- Cada card apresenta um trabalho/resultado visual com foto, título, categoria, descrição curta e CTA.
+- Um mesmo serviço ou categoria pode aparecer em mais de um card quando os trabalhos forem diferentes.
+- Contato, localização, pré-agendamento e mensagem pré-preenchida para WhatsApp.
+- Confirmação manual pelo salão, publicação e validação básica.
 
-As oito imagens devem ser próprias do salão ou estar autorizadas para uso. A seleção prioriza os serviços mais representativos do negócio.
+As imagens devem ser próprias ou autorizadas. Não se exige que cada card represente um serviço diferente; exige-se variedade real de trabalhos, correspondência entre título e foto e ausência de duplicatas.
 
 ## Complementares — orçamento à parte
 
@@ -31,13 +29,4 @@ As oito imagens devem ser próprias do salão ou estar autorizadas para uso. A s
 
 ## Regras para orçar adicionais
 
-Antes de estimar:
-1. Entender o resultado esperado.
-2. Identificar dependências e contas de terceiros.
-3. Definir quais dados serão tratados.
-4. Avaliar segurança, privacidade e manutenção.
-5. Delimitar o que será entregue e o que não será.
-6. Informar custos recorrentes e responsabilidades.
-7. Formalizar prazo, preço e critérios de aceite.
-
-Nenhum adicional é prometido apenas por constar nesta lista. Cada um depende de levantamento e aprovação comercial.
+Antes de estimar, entender o resultado esperado, dependências, dados tratados, segurança, privacidade, manutenção, custos recorrentes, responsabilidades, prazo, preço e critérios de aceite. Nenhum adicional é prometido sem levantamento e aprovação comercial.
