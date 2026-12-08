@@ -22,11 +22,14 @@ Não usar fotos de outro salão nem imagens particulares da Fulviane's como subs
 1. Registrar o perfil do Instagram e os links dos posts relevantes no cadastro do lead.
 2. Ao obter autorização para a prévia, confirmar se o salão permite usar algumas imagens publicadas no próprio perfil para montar uma demonstração privada.
 3. Registrar a autorização e o escopo: prévia privada, site final ou ambos.
-4. Selecionar oito imagens que representem serviços diferentes, evitando repetições.
-5. Registrar para cada arquivo: URL original do post, data da autorização, serviço representado, nome do arquivo local e status.
-6. Obter os arquivos por um canal autorizado: conexão oficial da conta profissional via Meta, pasta compartilhada pelo salão ou entrega de arquivos autorizada.
-7. Otimizar e armazenar os arquivos no diretório local do projeto da prévia, sem hotlink de URLs temporárias do CDN.
-8. Após a decisão comercial, confirmar a autorização para uso no site final e manter apenas os ativos aprovados.
+4. Montar uma matriz de oito cards antes de selecionar arquivos. Cada card deve corresponder a um serviço ou resultado visual distinto e comprovado no perfil/conteúdo autorizado. A grade pode ter, por exemplo, dois cards de cabelo e dois de estética, desde que cada um mostre procedimentos diferentes (ex.: loiros e alisamento), não apenas ângulos diferentes do mesmo trabalho.
+5. Para cada card, verificar correspondência direta entre serviço e foto, nitidez, foco, iluminação, enquadramento, resultado visível, ausência de marcas d'água/capturas de tela e resolução suficiente para o layout.
+6. Não preencher oito vagas à força. Se o perfil não mostrar oito serviços distintos com imagens adequadas, registrar os slots sem evidência e usar menos cards na prévia, ou combinar a grade com seções textuais após alinhamento. Nunca inventar serviço nem usar imagem genérica/aleatória como se fosse trabalho do salão.
+7. Evitar duplicatas e variações quase idênticas. Duas fotos de cabelo podem entrar, por exemplo, se uma demonstrar loiros e outra alisamento, com correspondência clara entre título e imagem.
+8. Registrar para cada arquivo: URL original do post, data da autorização, serviço representado, nome do arquivo local, qualidade aprovada/reprovada e status.
+9. Obter os arquivos por um canal autorizado: conexão oficial da conta profissional via Meta, pasta compartilhada pelo salão ou entrega de arquivos autorizada.
+10. Otimizar e armazenar os arquivos no diretório local do projeto da prévia, sem hotlink de URLs temporárias do CDN.
+11. Após a decisão comercial, confirmar a autorização para uso no site final e manter apenas os ativos aprovados.
 
 A autorização para uma prévia privada não equivale automaticamente à autorização para publicação em produção. Não publicar as imagens em domínio público nem reutilizá-las em outro cliente sem autorização apropriada.
 
