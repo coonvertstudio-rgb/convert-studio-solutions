@@ -6,7 +6,7 @@ Esta pasta contém a primeira base técnica genérica da oferta. Ela não é uma
 
 - `src/lib/salon-config.ts`: configuração independente por salão e oito cards de serviços.
 - `src/lib/booking.ts`: montagem da mensagem de pré-agendamento.
-- `src/components/ServiceGrid.tsx`: grade responsiva de oito cards com imagens e estado de fallback.
+- `src/components/ServiceGrid.tsx`: grade responsiva com até oito cards, imagens e estado de fallback. A oferta padrão completa usa oito; uma prévia pode usar menos quando o perfil não comprovar oito serviços/imagens adequados.
 
 ## Integração
 
@@ -26,4 +26,4 @@ Não inclua dados de outro salão. Cada cliente deve ter seus próprios textos, 
 
 A grade aceita imagens locais versionadas no projeto. Para produção, prefira baixar e otimizar os arquivos aprovados e guardá-los em `public/images/services/` ou no diretório de assets adotado pela aplicação. Evite usar URLs temporárias do CDN do Instagram como origem de produção.
 
-Leia `../docs/instagram-assets-workflow.md` para o fluxo de seleção e autorização de imagens. O arquivo `assets-manifest.example.json` registra oito slots, origem e estado de autorização. Depois de copiar o manifesto para a raiz do projeto do cliente e preencher os dados, valide com `node scripts/validate-salon-assets.mjs caminho/do/manifest.json`. O validador exige oito arquivos locais existentes e autorização registrada.
+Leia `../docs/instagram-assets-workflow.md` para o fluxo de seleção e autorização de imagens. A seleção deve variar os procedimentos, corresponder cada foto ao serviço nomeado e reprovar imagens de baixa qualidade ou quase duplicadas. Nunca completar vagas com serviços ou imagens sem evidência. O arquivo `assets-manifest.example.json` registra oito slots, origem e estado de autorização. Depois de copiar o manifesto para a raiz do projeto do cliente e preencher os dados, valide com `node scripts/validate-salon-assets.mjs caminho/do/manifest.json`. O validador exige oito arquivos locais existentes e autorização registrada.
