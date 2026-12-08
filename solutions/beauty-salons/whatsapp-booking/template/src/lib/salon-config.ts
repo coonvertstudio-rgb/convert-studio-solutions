@@ -47,6 +47,7 @@ export function validateSalonConfig(config: SalonConfig): string[] {
   for (const [index, service] of config.services.entries()) {
     if (!service.title.trim()) errors.push(`Informe o título do serviço ${index + 1}.`);
     if (!service.imageAlt.trim()) errors.push(`Informe o texto alternativo da imagem ${index + 1}.`);
+    if (!service.imageSrc?.trim()) errors.push(`Adicione a imagem aprovada do card ${index + 1}.`);
   }
   return errors;
 }
