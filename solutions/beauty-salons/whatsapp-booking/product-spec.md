@@ -1,7 +1,7 @@
 # Especificação do serviço — Site para Salões de Beleza com Pré-agendamento pelo WhatsApp
 
 - **Status:** primeira especificação comercial
-- **Versão:** 0.1
+- **Versão:** 0.2
 - **Área:** soluções produtizadas / beleza
 - **Modelo:** serviço de desenvolvimento personalizado sobre uma base técnica reutilizável
 
@@ -35,24 +35,26 @@ A adequação de cada lead deve ser validada individualmente. Não presumir que 
 - Informações de contato e localização fornecidas pelo cliente.
 - Chamadas para ação que direcionam ao contato ou ao pré-agendamento.
 
-### 4.2 Catálogo de serviços
+### 4.2 Catálogo visual de serviços — oito cards
 
-- Organização dos serviços e categorias.
-- Nome e descrição de cada serviço.
-- Imagens autorizadas, quando fornecidas e adequadas.
+- Exatamente oito cards destacados na grade padrão.
+- Cada card apresenta foto, nome do serviço, categoria e descrição curta.
+- CTA direciona para o pré-agendamento com o serviço selecionado.
+- Imagens devem representar serviços reais do salão e estar autorizadas para uso.
+- Conteúdo e ordem dos oito cards são configurados conforme os serviços mais relevantes daquele estabelecimento.
+- Serviços adicionais podem ser apresentados em texto ou em outra seção, conforme o escopo aprovado; a grade padrão mantém oito destaques.
 - Informação de preço somente conforme orientação do cliente; por padrão, não presumir nem publicar valores.
-- Filtros ou agrupamentos quando fizerem sentido para o volume de serviços.
 
 ### 4.3 Trabalhos e portfólio
 
-- Galeria de trabalhos, resultados ou ambiente.
+- Galeria complementar de trabalhos, resultados ou ambiente quando fizer sentido para o projeto.
 - Conteúdo e imagens fornecidos ou autorizados pelo salão.
 - Nenhuma imagem de cliente ou profissional será reutilizada de outro projeto sem autorização específica.
 
 ### 4.4 Pré-agendamento pelo WhatsApp
 
 Fluxo padrão proposto:
-1. Visitante seleciona o serviço.
+1. Visitante seleciona um dos serviços destacados.
 2. Informa preferências de profissional, quando aplicável.
 3. Pode indicar data e período preferidos.
 4. Pode incluir observação não sensível e opcional.
@@ -104,7 +106,7 @@ Personalizáveis no padrão:
 - Cores, tipografia e direção visual.
 - Nome, logotipo e identidade do salão.
 - Textos institucionais.
-- Serviços, categorias e descrições.
+- Os oito serviços destacados, categorias e descrições.
 - Imagens autorizadas.
 - Contatos, localização e horários.
 - Preferências de campos do pré-agendamento dentro do fluxo padrão.
@@ -122,8 +124,8 @@ Consultar `acceptance-criteria.md`. A entrega deve respeitar o escopo aprovado e
 ## 10. O que ainda precisa ser validado
 
 Esta especificação deriva de uma implementação real e deve ser validada em novas entregas:
-- Quais seções são essenciais para a maioria dos salões.
-- Quantidade de serviços e imagens que cabe no padrão.
+- Quais oito serviços são mais representativos por salão.
+- Como obter e aprovar as imagens com menor esforço.
 - Campos mais úteis para o pré-agendamento sem aumentar atrito.
 - Processo de coleta de conteúdo e aprovação.
 - Tempo real de produção e suporte.
